@@ -1,0 +1,16 @@
+{
+  "id": "cronosmc",
+  "name": "Cronosmc",
+  "addresses": [
+    "cronosmc.it",
+    "play.cronosmc.it"
+  ],
+  "primaryAddress": "play.cronosmc.it",
+  "primaryColor": "#FF8C1A",
+  "secondaryColor": "#FFB833",
+  "minecraftVersions": [
+    "1.21.*"
+  ],
+  "primaryMinecraftVersion": "1.21.11",
+  "crossplay": false
+}
